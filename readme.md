@@ -1,24 +1,28 @@
-## Hello, there! 👊
+<p align="center">
+  <img src="scene.svg" width="100%" alt="From electronics to programming"/>
+</p>
 
-My name is Gabriel, and I’m from Estância Velha, Rio Grande do Sul, Brazil. I’m transitioning from a background in computer network maintenance and management to focusing on software development. I created this GitHub account to share projects I’ve been working on, both to learn and practice new technologies and to track my progress. Currently, I work at [**Delta Sistemas**](https://www.linkedin.com/company/delta-sistemas/) as a Development Assistant.
+## Hi, I'm Gabriel 👋
 
-<a href="#">
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGhscWhiaDRzdHg2NXRoNjk5aWE0bWRkZ2xzeWp3M2d1cDZmYXdiNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dzaUX7CAG0Ihi/giphy.gif" title="hello" width="300" height="210" align="right" alt="Hello, there!](https://giphy.com/gifs/hello-hi-dzaUX7CAG0Ihi">
-</a>
+I'm a **Computer Engineering** student at **UFRGS** (Federal University of Rio Grande do Sul), Brazil.
 
-### Here's some of the stuff I like to use:
+My background is in electronics: I trained as an **Electronics and Telecommunications technician** at **Fundação Liberato**. I started my career at **DGT**, deploying security systems (IoT and CCTV) and training teams at institutions such as Brigada Militar and Polícia Civil in more than 20 cities across Rio Grande do Sul.
 
-#### In the front-end:
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=flat)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+I then moved into software at **Delta Sistemas** as a Development Assistant, working on a Flutter app, NFS-e (electronic invoice) integration and the Correios APIs.
 
-#### In the back-end:
-![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=white&style=flat)
-![C#](https://img.shields.io/badge/-C%23-239120?logo=c-sharp&logoColor=white&style=flat)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white&style=flat)
+Today I'm focused on my degree, bringing hardware and software together.
 
----
+## Languages & tools
 
+**Front-end**
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+
+**Back-end**
+
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)

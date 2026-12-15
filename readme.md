@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="scene.svg" width="100%" alt="From electronics to programming"/>
-</p>
-
 ## Hi, I'm Gabriel 👋
 
 I'm a **Computer Engineering** student at **UFRGS** (Federal University of Rio Grande do Sul), Brazil.
@@ -26,3 +22,7 @@ Today I'm focused on my degree, bringing hardware and software together.
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+
+<p align="center">
+  <img src="scene.svg" width="100%" alt="From electronics to programming"/>
+</p>

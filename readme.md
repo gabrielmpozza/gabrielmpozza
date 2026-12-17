@@ -16,7 +16,11 @@ Today I'm focused on my degree, bringing hardware and software together.
 
 **Back-end**
 
-<img src="https://skillicons.dev/icons?i=c,cs,php" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,php" />
+
+**Hardware**
+
+<img src="https://skillicons.dev/icons?i=arduino" />
 
 ---
 
